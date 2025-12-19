@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Sister 🌸</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(180deg,#fff5f8,#eef7f1);
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* PETALS */
+.petal{
+    position:fixed;
+    top:-10%;
+    width:10px;
+    height:10px;
+    background:#f6b6cc;
+    border-radius:50%;
+    opacity:0.5;
+    animation:fall linear infinite;
+}
+@keyframes fall{
+    to{transform:translateY(120vh) rotate(360deg);}
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+.hero h1{
+    font-size:3rem;
+    color:#d46a92;
+    animation:glow 3s infinite alternate;
+}
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+    color:#555;
+}
+@keyframes glow{
+    from{text-shadow:0 0 5px #f3b5c9;}
+    to{text-shadow:0 0 18px #e88bb1;}
+}
+
+/* PHOTO */
+.photo-section{
+    position: relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:60px 0;
+    padding:40px 0;
+}
+.photo-section::before{
+    content:"";
+    position:absolute;
+    width:420px;
+    height:520px;
+    background:url("sis.jpg") center/cover no-repeat;
+    filter: blur(3px);
+    opacity:0.35;
+    border-radius:40px;
+    z-index:0;
+}
+.photo-frame{
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    overflow:hidden;
+    border:6px solid #f1b5c9;
+    box-shadow:0 0 30px rgba(0,0,0,0.18);
+    animation:breathe 4s ease-in-out infinite;
+    position:relative;
+    z-index:1;
+}
+.photo-frame img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+@keyframes breathe{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.05);}
+}
+
+/* SECTIONS */
+section{
+    max-width:900px;
+    margin:auto;
+    padding:60px 20px;
+    text-align:center;
+}
+section h2{
+    color:#6fa88d;
+    margin-bottom:20px;
+}
+section p{
+    font-size:1.05rem;
+    line-height:1.8;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+.card{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+.card:hover{
+    transform:translateY(-8px);
+}
+
+/* FINAL */
+.final{
+    background:linear-gradient(180deg,#eef7f1,#fff5f8);
+    border-radius:30px;
+    padding:60px 25px;
+    margin-bottom:80px;
+}
+.final p{
+    font-size:1.2rem;
+}
+
+/* MUSIC BUTTON */
+.music-btn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#f1b5c9;
+    color:white;
+    border:none;
+    padding:12px 18px;
+    border-radius:30px;
+    cursor:pointer;
+    box-shadow:0 5px 15px rgba(0,0,0,0.25);
+}
+</style>
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+</audio>
+<button class="music-btn" onclick="toggleMusic()">🎵 Music</button>
+
+<!-- PETALS SCRIPT -->
+<script>
+for(let i=0;i<30;i++){
+    let p=document.createElement("div");
+    p.className="petal";
+    p.style.left=Math.random()*100+"%";
+    p.style.animationDuration=8+Math.random()*8+"s";
+    document.body.appendChild(p);
+}
+</script>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>Happy Birthday My Dearest Sister 🎂🌸</h1>
+        <p>Celebrating a beautiful soul destined to heal the world</p>
+    </div>
+</div>
+
+<!-- PHOTO -->
+<div class="photo-section">
+    <div class="photo-frame">
+        <img src="sis.jpg" alt="My Sister">
+    </div>
+</div>
+
+<!-- BIRTHDAY WISHES -->
+<section>
+    <h2>Birthday Wishes Just for You 🎉</h2>
+    <p>
+        On this special day, I want you to smile and remember how amazing you are 💖<br><br>
+        May this birthday bring peace to your heart, confidence in your journey,
+        and strength to achieve every dream you hold close.<br><br>
+        Another year older, another year wiser ✨
+    </p>
+</section>
+
+<!-- ABOUT -->
+<section>
+    <h2>The Healer’s Heart 🌿</h2>
+    <p>
+        You chose a path where kindness comes first and healing matters most.
+        Your journey as an Ayurveda student reflects patience, discipline,
+        and a deep desire to bring balance and peace into the world.
+    </p>
+</section>
+
+<!-- AYURVEDA JOURNEY -->
+<section>
+    <h2>Your Ayurveda Journey 🌱</h2>
+    <div class="cards">
+        <div class="card">🌿 Nature-based Healing</div>
+        <div class="card">🧘 Balance of Body & Mind</div>
+        <div class="card">🤍 Service to Humanity</div>
+        <div class="card">🔥 Discipline & Dedication</div>
+    </div>
+</section>
+
+<!-- FINAL MESSAGE -->
+<section class="final">
+    <p>
+        My best sister 💖<br><br>
+        I’ve seen your effort, your calm strength, and your silent determination.<br>
+        Choosing Ayurveda means choosing a life of healing and balance — and that makes you extraordinary.<br><br>
+        <b>Happy Birthday 🎂 & Great Wishes for Your Beautiful Future 🌿✨</b><br>
+        May your hands bring healing, your heart stay peaceful,
+        and your knowledge uplift countless lives.<br><br>
+        The world truly needs healers like you 🌸
+    </p>
+</section>
+
+<script>
+let music=document.getElementById("bgMusic");
+function toggleMusic(){
+    if(music.paused){music.play();}
+    else{music.pause();}
+}
+</script>
+
+</body>
+</html>
