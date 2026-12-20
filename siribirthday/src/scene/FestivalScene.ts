@@ -170,8 +170,8 @@ export class FestivalScene {
   private async setupParticles(): Promise<void> {
     const texLoader = new THREE.TextureLoader();
     const [sakuraTex, fireflyTex] = await Promise.all([
-      texLoader.loadAsync('./assets/textures/sakura_petals/sakura_petals_atlas.png'),
-      texLoader.loadAsync('./assets/textures/magical_particles/magical_firefly_atlas.png'),
+      texLoader.loadAsync('/siri-birthday/assets/textures/sakura_petals/sakura_petals_atlas.png'),
+      texLoader.loadAsync('/siri-birthday/assets/textures/magical_particles/magical_firefly_atlas.png'),
     ]);
     sakuraTex.colorSpace = THREE.SRGBColorSpace;
     fireflyTex.colorSpace = THREE.SRGBColorSpace;
@@ -340,8 +340,8 @@ export class FestivalScene {
 
   private async loadCoreModels(onProgress?: (pct: number) => void): Promise<void> {
     const [torii, tree] = await Promise.all([
-      this.loadModel('./assets/models/torii_gate/torii_gate.glb'),
-      this.loadModel('./assets/models/sakura_tree/sakura_tree.glb'),
+      this.loadModel('/siri-birthday/assets/models/torii_gate/torii_gate.glb'),
+      this.loadModel('/siri-birthday/assets/models/sakura_tree/sakura_tree.glb'),
     ]);
     onProgress?.(85);
 
@@ -370,9 +370,9 @@ export class FestivalScene {
 
   private async loadDecorations(): Promise<void> {
     const [stoneLantern, hangingLantern, wisteria] = await Promise.all([
-      this.loadModel('./assets/models/stone_lantern/japanese_stone_lantern.glb'),
-      this.loadModel('./assets/models/lanterns/japanese_hanging_lantern.glb'),
-      this.loadModel('./assets/models/wisteria/wisteria_cluster.glb'),
+      this.loadModel('/siri-birthday/assets/models/stone_lantern/japanese_stone_lantern.glb'),
+      this.loadModel('/siri-birthday/assets/models/lanterns/japanese_hanging_lantern.glb'),
+      this.loadModel('/siri-birthday/assets/models/wisteria/wisteria_cluster.glb'),
     ]);
 
     if (stoneLantern) {

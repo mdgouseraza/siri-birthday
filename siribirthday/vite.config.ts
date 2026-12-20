@@ -1,7 +1,7 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: './',
+  base: '/siri-birthday/',
   build: {
     target: 'es2022',
     outDir: 'dist',

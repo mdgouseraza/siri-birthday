@@ -98,7 +98,7 @@ export class CakeStage {
 
     try {
       const loader = new GLTFLoader();
-      const gltf = await loader.loadAsync('./assets/models/birthday_cake/sakura_birthday_cake.glb');
+      const gltf = await loader.loadAsync('/siri-birthday/assets/models/birthday_cake/sakura_birthday_cake.glb');
       this.cakeGroup = gltf.scene;
       this.cakeGroup.position.set(0, 0, 0);
       this.cakeGroup.traverse((child) => {

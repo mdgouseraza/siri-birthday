@@ -72,7 +72,7 @@ export const STORY_CONFIG = {
       title: 'The Cutest Soul',
       body: 'Your smile could win wars and heal hearts, all at once.',
       accent: '#ff6fae',
-      sticker: './assets/characters/stickers/sticker_01_cheering.png',
+      sticker: '/siri-birthday/assets/characters/stickers/sticker_01_cheering.png',
     },
     {
       id: 'ch-brave',
@@ -81,7 +81,7 @@ export const STORY_CONFIG = {
       title: 'The Brave One',
       body: 'You face everything with courage that nobody even sees coming.',
       accent: '#2fd28a',
-      sticker: './assets/characters/stickers/sticker_04_surprised.png',
+      sticker: '/siri-birthday/assets/characters/stickers/sticker_04_surprised.png',
     },
     {
       id: 'ch-moon',
@@ -90,7 +90,7 @@ export const STORY_CONFIG = {
       title: 'Moonlight Vibes',
       body: "Calm, glowing and kind — you're the comfort in every night.",
       accent: '#9b7bff',
-      sticker: './assets/characters/stickers/sticker_02_shy.png',
+      sticker: '/siri-birthday/assets/characters/stickers/sticker_02_shy.png',
     },
     {
       id: 'ch-dango',
@@ -99,7 +99,7 @@ export const STORY_CONFIG = {
       title: 'Sweet Like Dango',
       body: 'Pure sweetness with a little bit of sparkle on top.',
       accent: '#ffb347',
-      sticker: './assets/characters/stickers/sticker_07_heart_eyes.png',
+      sticker: '/siri-birthday/assets/characters/stickers/sticker_07_heart_eyes.png',
     },
     {
       id: 'ch-festival',
@@ -108,7 +108,7 @@ export const STORY_CONFIG = {
       title: 'Festival Heart',
       body: 'Wherever you go, a celebration somehow follows.',
       accent: '#ff5a5f',
-      sticker: './assets/characters/stickers/sticker_08_confetti.png',
+      sticker: '/siri-birthday/assets/characters/stickers/sticker_08_confetti.png',
     },
     {
       id: 'ch-next',
@@ -117,17 +117,17 @@ export const STORY_CONFIG = {
       title: 'The Best Is Next',
       body: "This year is yours. Dream bigger — I'm cheering the loudest.",
       accent: '#18b7a0',
-      sticker: './assets/characters/stickers/sticker_03_happy_tears.png',
+      sticker: '/siri-birthday/assets/characters/stickers/sticker_03_happy_tears.png',
     },
   ] as StoryChapter[],
   memories: [
     {
-      src: './assets/characters/siri/siri_portrait_ghibli.jpg',
+      src: '/siri-birthday/assets/characters/siri/siri_portrait_ghibli.jpg',
       caption: 'Real Portrait · Soft Ghibli Glow',
       tag: 'Real Photo',
     },
     {
-      src: './assets/characters/siri/siri_portrait_underwater.jpg',
+      src: '/siri-birthday/assets/characters/siri/siri_portrait_underwater.jpg',
       caption: 'Real Portrait · Sunlit Water Magic',
       tag: 'Real Photo',
     },

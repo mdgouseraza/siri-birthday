@@ -260,7 +260,7 @@ export async function createParticleSimulation(
   }
 
   try {
-    const factory = await loadWasmScript('./wasm/particles.js');
+    const factory = await loadWasmScript('/siri-birthday/wasm/particles.js');
     const mod = await factory();
     const wasmSim = new WasmParticleSim(mod);
 

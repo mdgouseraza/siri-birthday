@@ -199,7 +199,7 @@ async function bootstrap(): Promise<void> {
   // Cake stage stays a lightweight portrait until it approaches the viewport.
   const cakeWrap = document.getElementById('cake-canvas-wrap');
   if (cakeWrap) {
-    cakeWrap.innerHTML = '<img src="./assets/characters/siri/siri_birthday_princess.png" alt="Sakura Birthday Cake Fallback" style="height:100%;margin:0 auto;object-fit:contain;" />';
+    cakeWrap.innerHTML = '<img src="/siri-birthday/assets/characters/siri/siri_birthday_princess.png" alt="Sakura Birthday Cake Fallback" style="height:100%;margin:0 auto;object-fit:contain;" />';
   }
   let cakeStage: CakeStage | null = null;
   let cake3dOk = false;
@@ -257,7 +257,7 @@ async function bootstrap(): Promise<void> {
   const muteBtn = document.getElementById('mute-btn');
   const volSlider = document.getElementById('volume-slider') as HTMLInputElement | null;
 
-  const audio = new AudioEngine('./assets/audio/birthday_theme_bg.mp3', (playing, muted) => {
+  const audio = new AudioEngine('/siri-birthday/assets/audio/birthday_theme_bg.mp3', (playing, muted) => {
     if (audioBtn) audioBtn.textContent = playing ? '⏸ Pause' : '🎵 Music';
     if (muteBtn) muteBtn.textContent = muted ? '🔇' : '🔊';
   });
