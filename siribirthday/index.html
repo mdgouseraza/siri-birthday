@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Happy Birthday Siri ✦ Sakura Festival</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Shippori+Mincho:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="scroll-progress" aria-hidden="true"></div>
+    <div id="webgl-bg" aria-hidden="true"></div>
+
+    <!-- Top HUD -->
+    <header class="hud-bar">
+      <button id="quality-pill" class="hud-pill" type="button" title="Tap to cycle graphics tier">
+        <span id="quality-label">AUTO</span>
+      </button>
+      <div class="hud-controls">
+        <div class="hud-pill volume-wrap">
+          <label for="volume-slider" class="sr-only">Volume</label>
+          <input id="volume-slider" class="volume-slider" type="range" min="0" max="1" step="0.05" value="0.65" />
+        </div>
+        <button id="mute-btn" class="hud-pill" type="button" aria-label="Mute or unmute audio">🔊</button>
+        <button id="audio-btn" class="hud-pill" type="button">🎵 Music</button>
+      </div>
+    </header>
+
+    <nav id="story-nav" class="story-nav" aria-label="Birthday story chapters">
+      <a href="#ch-festival">Festival</a>
+      <a href="#ch-healer">Healer</a>
+      <a href="#ch-sparkle">Power</a>
+      <a href="#ch-memories">Memories</a>
+      <a href="#ch-princess">Princess</a>
+      <a href="#ch-cake">Cake</a>
+      <a href="#ch-letter">Letter</a>
+      <a href="#ch-finale">Finale</a>
+    </nav>
+
+    <!-- Chapter 01: The Invitation -->
+    <section id="intro-gate" class="intro-gate" aria-label="Birthday Invitation">
+      <div class="gate-card">
+        <p class="gate-eyebrow">✦ 20 · December · 2026 ✦</p>
+        <h1 class="gate-title">A Sakura Night for <span>Siri</span></h1>
+        <p class="gate-sub">Celebrating a beautiful soul destined to heal the world 🌸</p>
+        <div class="load-bar"><div id="load-fill" class="load-fill"></div></div>
+        <button id="enter-btn" class="btn-primary" type="button">Enter the Festival ✨</button>
+      </div>
+    </section>
+
+    <main id="story-root">
+      <!-- Chapter 02: Enter the Festival -->
+      <section class="chapter" id="ch-festival">
+        <div class="container panel">
+          <span class="chapter-tag">Chapter 02 · Enter the Festival</span>
+          <div class="hero-grid">
+            <div>
+              <h2 class="section-title">Happy Birthday, <em>Siri</em></h2>
+              <p class="lead">
+                Some people light up a room. Siri lights up the whole season. Step through the torii gate into a moonlit night crafted just for you.
+              </p>
+              <p id="typed-line" class="typed-line"></p>
+            </div>
+            <div>
+              <img
+                src="./assets/characters/siri/siri_character_reference.png"
+                alt="Siri in pink sakura kimono"
+                class="hero-char"
+                loading="eager"
+              />
+            </div>
+          </div>
+
+          <div class="marquee-wrap" aria-hidden="true">
+            <div id="marquee-track" class="marquee-track"></div>
+          </div>
+
+          <div class="video-frame">
+            <video
+              data-src="./assets/videos/01_sakura_opening_cinematic.mp4"
+              poster="./assets/videos/01_sakura_opening_cinematic_poster.jpg"
+              playsinline
+              muted
+              loop
+              preload="metadata"
+            ></video>
+            <span class="video-caption">Sakura Shrine Opening</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 03: Siri's World & The Healer's Heart -->
+      <section class="chapter" id="ch-healer">
+        <div class="container panel">
+          <span class="chapter-tag">Chapter 03 · Siri's World</span>
+          <h2 class="section-title">The <em>Healer's</em> Heart 🌿</h2>
+          <p id="ayurveda-intro" class="lead"></p>
+
+          <div class="grid-2" style="align-items: center;">
+            <img
+              src="./assets/characters/siri/siri_character_turnaround_sheet.png"
+              alt="Siri Anime Character Model Sheet"
+              style="border-radius: 16px; border: 1px solid var(--border-soft);"
+              loading="lazy"
+            />
+            <div id="ayurveda-cards" class="grid-2" style="margin-top: 0;"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 04: Sparkle Breathing & 6 Chapters -->
+      <section class="chapter" id="ch-sparkle">
+        <div class="container panel">
+          <span class="chapter-tag">Chapter 04 · Sparkle Breathing</span>
+          <h2 class="section-title">Siri's <em>Power Levels</em></h2>
+          <p class="lead">Breathing Style: <strong>Sparkle Breathing — Form 1: Instant Smile.</strong></p>
+
+          <div id="stat-list" class="stat-list"></div>
+          <div id="chapters-grid" class="grid-3"></div>
+        </div>
+      </section>
+
+      <!-- Chapter 05: Memories -->
+      <section class="chapter" id="ch-memories">
+        <div class="container panel">
+          <span class="chapter-tag">Chapter 05 · Memories</span>
+          <h2 class="section-title">Caught in <em>Real Moments</em></h2>
+          <p class="lead">Two unforgettable portraits of Siri, framed under the lantern glow.</p>
+
+          <div class="video-frame">
+            <video
+              data-src="./assets/videos/02_siri_enters_festival.mp4"
+              poster="./assets/videos/02_siri_enters_festival_poster.jpg"
+              playsinline
+              muted
+              loop
+              preload="metadata"
+            ></video>
+            <span class="video-caption">Siri Arrives at the Festival</span>
+          </div>
+
+          <div id="memories-grid" class="grid-2"></div>
+        </div>
+      </section>
+
+      <!-- Chapter 06: Sakura Princess -->
+      <section class="chapter" id="ch-princess">
+        <div class="container panel">
+          <span class="chapter-tag">Chapter 06 · Sakura Princess</span>
+          <div class="hero-grid">
+            <div>
+              <h2 class="section-title">The <em>Sakura Princess</em> Reveal 🌸</h2>
+              <p class="lead">
+                Surrounded by wisteria and floating lanterns, today belongs completely to you.
+              </p>
+              <div class="video-frame">
+                <video
+                  data-src="./assets/videos/03_siri_sakura_transformation.mp4"
+                  poster="./assets/videos/03_siri_sakura_transformation_poster.jpg"
+                  playsinline
+                  muted
+                  loop
+                  preload="metadata"
+                ></video>
+                <span class="video-caption">Sakura Transformation</span>
+              </div>
+            </div>
+            <div>
+              <img
+                src="./assets/characters/siri/siri_birthday_princess.png"
+                alt="Siri Birthday Sakura Princess"
+                class="hero-char"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 07: The Interactive 3D Birthday Cake -->
+      <section class="chapter" id="ch-cake">
+        <div class="container panel">
+          <span class="chapter-tag">Chapter 07 · Make a Wish</span>
+          <h2 class="section-title">Close Your Eyes… <em>Blow!</em></h2>
+          <p class="lead">Drag or swipe the 3D cake to admire it, then tap to blow out the candles.</p>
+
+          <div class="cake-layout" style="margin-top: 20px;">
+            <div id="cake-canvas-wrap" aria-label="Interactive 3D Sakura Birthday Cake"></div>
+            <div style="text-align: center;">
+              <button id="blow-btn" class="btn-primary" type="button">🌬️ Make a Wish &amp; Blow</button>
+              <div id="cake-wish-msg" class="cake-wish-msg"></div>
+              <img
+                src="./assets/characters/chibi/chibi_sakura_kimono_cheerleader.png"
+                alt="Chibi Siri cheering"
+                class="chibi-cheer"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 08: The Letter -->
+      <section class="chapter" id="ch-letter">
+        <div class="container">
+          <div id="letter-paper" class="letter-paper"></div>
+        </div>
+      </section>
+
+      <!-- Chapter 09: Final Blessing -->
+      <section class="chapter" id="ch-finale">
+        <div class="container panel" style="text-align: center;">
+          <span class="chapter-tag">Chapter 09 · Final Blessing</span>
+          <h2 id="finale-headline" class="section-title"></h2>
+          <p id="finale-body" class="lead" style="margin: 0 auto;"></p>
+
+          <div class="video-frame">
+            <video
+              data-src="./assets/videos/04_birthday_finale.mp4"
+              poster="./assets/videos/04_birthday_finale_poster.jpg"
+              playsinline
+              muted
+              loop
+              preload="metadata"
+            ></video>
+            <span class="video-caption">Birthday Finale</span>
+          </div>
+
+          <div style="margin-top: 24px;">
+            <button id="replay-btn" class="btn-secondary" type="button">↑ Replay the Festival</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
